@@ -1,8 +1,8 @@
-IF DB_ID(N'MaisonShop') IS NULL
-    CREATE DATABASE MaisonShop;
+IF DB_ID(N'maisondb') IS NULL
+    CREATE DATABASE maisondb;
 GO
 
-USE MaisonShop;
+USE maisondb;
 GO
 
 SET ANSI_NULLS ON;
@@ -675,7 +675,7 @@ OUTER APPLY (SELECT MAX(x.created_at) AS last_reply_at FROM dbo.ContactFormRepli
 GO
 
 
-USE MaisonShop;
+USE maisondb;
 GO
 
 SET ANSI_NULLS ON;
@@ -1120,5 +1120,5 @@ IF NOT EXISTS (SELECT 1 FROM dbo.PromoCodes WHERE code = N'WELCOME10')
     INSERT dbo.PromoCodes (code, description, kind, value, min_subtotal) VALUES (N'WELCOME10', N'10% off orders of 100 or more', N'percent', 10, 100);
 
 COMMIT TRANSACTION;
-PRINT N'MaisonShop is ready.';
+PRINT N'maisondb is ready.';
 GO
