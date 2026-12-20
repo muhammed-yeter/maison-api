@@ -289,7 +289,7 @@ CREATE TABLE dbo.StoreSettings (
     updated_at        DATETIME2(3)  NOT NULL CONSTRAINT DF_StoreSettings_Updated DEFAULT SYSUTCDATETIME()
 );
 INSERT dbo.StoreSettings (id, store_name, currency, free_shipping_from, shipping_standard, shipping_express, returns_days)
-VALUES (1, N'MAISON', 'USD', 150.00, 8.00, 18.00, 30);
+VALUES (1, N'Maison', 'USD', 150.00, 8.00, 18.00, 30);
 GO
 
 CREATE TABLE dbo.PromoCodes (
